@@ -58,7 +58,7 @@ def run_single_iteration(config, array):
 
       metrics_results = metrics_none(config, point, triage_results.chosen_emergency_hospital)
       
-      sensitivity = model(10)
+      sensitivity = model(11)
       
       match config.sensitivity:
         case 90:

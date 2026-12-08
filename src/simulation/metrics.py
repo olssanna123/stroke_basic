@@ -21,6 +21,6 @@ def metrics_none(config, point, hospital):
 
     metrics = get_all_route_times(point, hospital_coordinates, su)
 
-    build_routes(point, hospital_coordinates,   su)
+#    build_routes(point, hospital_coordinates,   su)
 
     return metrics
